@@ -1,0 +1,7 @@
+role	dataset	trait	accession	source	n_cases	n_controls	n_total	ancestry	notes
+exposure	UK Biobank telomere length	LTL	ieu-b-4879	IEU OpenGWAS	NA	NA	472174	European	continuous trait, observed scale
+outcome_discovery	FinnGen release 13	C3_THYROID_GLAND_WIDE	FinnGen R13	https://www.finngen.fi/en/access_results	3003	372159	375162	Finnish	case fraction 0.0081
+outcome_consistency	Thyroid cancer meta-analysis	thyroid cancer	GCST90627763	GWAS Catalog	14764	2091602	2106366	European	case fraction 0.0070, partially overlaps FinnGen via UK Biobank
+outcome_mvp	Million Veteran Program	PheCode 193	GCST90475600	GWAS Catalog	2370	448487	450857	European	MVP contributes to GCST90627763
+residual_share	GWAS-by-subtraction, LTL-shared component	TC_share	derived	stage 02	NA	NA	NA	European	orthogonal model, rG component fixed at 0
+residual_specific	GWAS-by-subtraction, LTL-independent component	TC_special	derived	stage 02	NA	NA	NA	European	"LTL-independent, not thyroid-specific"

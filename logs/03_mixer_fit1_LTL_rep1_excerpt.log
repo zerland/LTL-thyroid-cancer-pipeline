@@ -1,0 +1,55 @@
+﻿# MiXeR fit1 (LTL), replicate 1 — head and tail of the archived log
+
+
+20261205 11:05:40.766893	============= new session =============
+20261205 11:05:40.767222	=***********************************************************************
+20261205 11:05:40.767446	=* mixer.py: Univariate and Bivariate Causal Mixture for GWAS
+20261205 11:05:40.767660	=* Version 1.2.0
+20261205 11:05:40.768049	=* (c) 2016-2020 Oleksandr Frei, Alexey A. Shadrin, Dominic Holland
+20261205 11:05:40.768296	=* Norwegian Centre for Mental Disorders Research / University of Oslo
+20261205 11:05:40.768524	=* Center for Multimodal Imaging and Genetics / UCSD
+20261205 11:05:40.768752	=* GNU General Public License v3
+20261205 11:05:40.768984	=***********************************************************************
+20261205 11:05:40.769351	=Call: 
+20261205 11:05:40.769623	=./mixer.py fit1 \
+20261205 11:05:40.769893	=	--out /media/fwq/026F87004D790B23/OmicsGWAS/admin/runs/run_mixer/LTL_vs_TC/mixer_uni/LTL.fit.rep1 \
+20261205 11:05:40.770150	=	--bim-file /media/fwq/writable/MRmyy_refer_file/mixer/reference/1000G_EUR_Phase3_plink/1000G.EUR.QC.@.bim \
+20261205 11:05:40.770406	=	--ld-file /media/fwq/writable/MRmyy_refer_file/mixer/reference/1000G_EUR_Phase3_plink/1000G.EUR.QC.@.run4.ld \
+20261205 11:05:40.770696	=	--trait1-file /media/fwq/026F87004D790B23/OmicsGWAS/admin/runs/run_mixer/LTL_vs_TC/LTL.csv.gz \
+20261205 11:05:40.771002	=	--extract /media/fwq/writable/MRmyy_refer_file/mixer/reference/1000G_EUR_Phase3_plink/1000G.EUR.QC.prune_maf0p05_rand2M_r2p8.rep1.snps \
+20261205 11:05:40.771286	=	--threads 6 
+20261205 11:05:40.771574	 Dispose context (id=0)
+20261205 11:05:40.772485	 Create new context (id=0)
+20261205 11:05:40.772826	>init(bim_file=/media/fwq/writable/MRmyy_refer_file/mixer/reference/1000G_EUR_Phase3_plink/1000G.EUR.QC.@.bim, frq_file=, chr_labels=1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22, trait1_file=/media/fwq/026F87004D790B23/OmicsGWAS/admin/runs/run_mixer/LTL_vs_TC/LTL.csv.gz, trait2_file=, exclude=, extract=/media/fwq/writable/MRmyy_refer_file/mixer/reference/1000G_EUR_Phase3_plink/1000G.EUR.QC.prune_maf0p05_rand2M_r2p8.rep1.snps); 
+20261205 11:05:40.775852	 Construct reference from 22 files...
+20261205 11:05:41.040398	 Found 141123 variants in /media/fwq/writable/MRmyy_refer_file/mixer/reference/1000G_EUR_Phase3_plink/1000G.EUR.QC.22.bim
+20261205 11:05:41.050905	 Found 221626 variants in /media/fwq/writable/MRmyy_refer_file/mixer/reference/1000G_EUR_Phase3_plink/1000G.EUR.QC.20.bim
+20261205 11:05:41.057929	 Found 138712 variants in /media/fwq/writable/MRmyy_refer_file/mixer/reference/1000G_EUR_Phase3_plink/1000G.EUR.QC.21.bim
+20261205 11:05:41.064714	 Found 232363 variants in /media/fwq/writable/MRmyy_refer_file/mixer/reference/1000G_EUR_Phase3_plink/1000G.EUR.QC.19.bim
+20261205 11:05:41.123756	 Found 269222 variants in /media/fwq/writable/MRmyy_refer_file/mixer/reference/1000G_EUR_Phase3_plink/1000G.EUR.QC.17.bim
+20261205 11:05:41.161842	 Found 285156 variants in /media/fwq/writable/MRmyy_refer_file/mixer/reference/1000G_EUR_Phase3_plink/1000G.EUR.QC.18.bim
+20261205 11:05:41.162543	 Found 287001 variants in /media/fwq/writable/MRmyy_refer_file/mixer/reference/1000G_EUR_Phase3_plink/1000G.EUR.QC.15.bim
+20261205 11:05:41.201625	 Found 316981 variants in /media/fwq/writable/MRmyy_refer_file/mixer/reference/1000G_EUR_Phase3_plink/1000G.EUR.QC.16.bim
+
+... [truncated] ...
+
+20261205 13:53:58.938265	 diag: options.k_max_=20000
+20261205 13:53:58.938533	 diag: options.use_complete_tag_indices_=0
+20261205 13:53:58.938799	 diag: options.disable_snp_to_tag_map_=0
+20261205 13:53:58.939046	 diag: options.max_causals_=100000
+20261205 13:53:58.939288	 diag: options.num_components_=1
+20261205 13:53:58.939522	 diag: options.r2_min_=0
+20261205 13:53:58.939750	 diag: options.z1max_=1e+10
+20261205 13:53:58.939995	 diag: options.z2max_=1e+10
+20261205 13:53:58.940223	 diag: options.cost_calculator_=1 (Gaussian)
+20261205 13:53:58.940528	 diag: options.aux_option_=1 (Ezvec2)
+20261205 13:53:58.940819	 diag: options.cache_tag_r2sum_=no
+20261205 13:53:58.941081	 diag: options.seed_=123
+20261205 13:53:58.941321	 diag: options.cubature_abs_error_=0
+20261205 13:53:58.941566	 diag: options.cubature_rel_error_=1e-05
+20261205 13:53:58.941807	 diag: options.cubature_max_evals_=1000
+20261205 13:53:58.942062	 diag: options.calc_k_pdf_=0
+20261205 13:53:58.942300	 diag: options.ld_format_version_=-1
+20261205 13:53:58.942576	 diag: options.retrieve_ld_sum_type_=0
+20261205 13:53:58.942821	 diag: Estimated memory usage (total): 971796172 bytes
+20261205 13:53:58.943291	=Done

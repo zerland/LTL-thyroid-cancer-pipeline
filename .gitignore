@@ -1,0 +1,26 @@
+# data and intermediate objects are never committed
+data/
+work/
+reference/*.ldscore*
+reference/eur_w_ld_chr/
+reference/1000G_EUR_Phase3_plink/
+reference/GTEx_v8/
+reference/eQTLGen/
+reference/mixer/
+tools/
+config/config.sh
+
+# outputs are regenerated; only the small summary tables are tracked
+results/*
+!results/README.md
+!results/table*.tsv
+!results/manuscript_constants.tsv
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.Rhistory
+.RData
+.Rproj.user/

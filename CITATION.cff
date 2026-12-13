@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the manuscript and the Zenodo archive."
+title: "LTL-thyroid-cancer genetic architecture pipeline"
+abstract: >-
+  Analysis workflow for decomposing the genetic covariance between leukocyte
+  telomere length and thyroid cancer into an LTL-shared and an LTL-independent
+  component, and for characterising the LTL-independent component at locus,
+  gene and single-cell level.
+authors:
+  - family-names: "To be completed"
+    given-names: "To be completed"
+version: 1.0.0
+date-released: "2026-12-13"
+license: MIT
+repository-code: "https://github.com/[repository]/LTL-thyroid-cancer-pipeline"
+identifiers:
+  - type: doi
+    value: "[Zenodo DOI]"
+    description: "Archived release of the analysis code"
+references:
+  - type: article
+    title: >-
+      Telomere length contributes little and in a model-dependent way to the
+      polygenic architecture of thyroid cancer: a multi-cohort summary-statistics
+      decomposition
+    status: submitted
+keywords:
+  - thyroid cancer
+  - leukocyte telomere length
+  - GWAS-by-subtraction
+  - genomic SEM
+  - MiXeR
+  - Mendelian randomisation
+  - transcriptome-wide association
