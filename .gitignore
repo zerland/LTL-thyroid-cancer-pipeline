@@ -8,6 +8,7 @@ reference/GTEx_v8/
 reference/eQTLGen/
 reference/mixer/
 tools/
+config/config.R
 config/config.sh
 
 # outputs are regenerated; only the small summary tables are tracked

@@ -54,7 +54,7 @@ the results and the limitations.**
 
 ## Residual summary statistics
 
-`02_gwas_by_subtraction.R` writes two LDSC-ready files:
+`scripts/03_gwas_by_subtraction.R` writes two LDSC-ready files:
 
 * `TC_share.sumstats.gz` — the model-implied LTL-shared component
 * `TC_special.sumstats.gz` — the LTL-independent residual component

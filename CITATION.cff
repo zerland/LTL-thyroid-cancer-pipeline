@@ -1,23 +1,48 @@
 cff-version: 1.2.0
-message: "If you use this code, please cite the manuscript and the Zenodo archive."
+message: "If you use this code, please cite the OmicsGWAS platform, the manuscript, and the Zenodo archive."
 title: "LTL-thyroid-cancer genetic architecture pipeline"
 abstract: >-
   Analysis workflow for decomposing the genetic covariance between leukocyte
   telomere length and thyroid cancer into an LTL-shared and an LTL-independent
   component, and for characterising the LTL-independent component at locus,
-  gene and single-cell level.
+  gene and single-cell level. All stages are orchestrated through the
+  OmicsGWAS package (>= 6.0.2).
 authors:
-  - family-names: "To be completed"
-    given-names: "To be completed"
+  - family-names: "Mei"
+    given-names: "Yunyun"
 version: 1.0.0
 date-released: "2026-12-13"
-license: MIT
-repository-code: "https://github.com/[repository]/LTL-thyroid-cancer-pipeline"
+license: GPL-3.0-or-later
+repository-code: "https://github.com/zerland/LTL-thyroid-cancer-pipeline"
 identifiers:
   - type: doi
     value: "[Zenodo DOI]"
     description: "Archived release of the analysis code"
 references:
+  - type: software
+    title: "OmicsGWAS: A Multi-Omics Integrative Analysis Platform for Genome-Wide Association Studies"
+    authors:
+      - family-names: "Zhang"
+        given-names: "X"
+      - family-names: "Li"
+        given-names: "K"
+      - family-names: "Zhang"
+        given-names: "Y"
+      - family-names: "Liu"
+        given-names: "C"
+      - family-names: "Huang"
+        given-names: "S"
+      - family-names: "Jin"
+        given-names: "Y"
+      - family-names: "Gao"
+        given-names: "Y"
+      - family-names: "Cheng"
+        given-names: "Q"
+      - family-names: "Mei"
+        given-names: "Y"
+    year: 2026
+    journal: "Med Research"
+    version: "6.0.2"
   - type: article
     title: >-
       Telomere length contributes little and in a model-dependent way to the
@@ -32,3 +57,4 @@ keywords:
   - MiXeR
   - Mendelian randomisation
   - transcriptome-wide association
+  - OmicsGWAS

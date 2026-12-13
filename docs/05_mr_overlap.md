@@ -53,7 +53,7 @@ consortium. For GCST90627763 that inflation is not fully correctable — hence t
 
 ## LCV
 
-`09_lcv.R` estimates the genetic causal proportion (GCP). GCP = 1 means the
+`scripts/07_lcv.R` estimates the genetic causal proportion (GCP). GCP = 1 means the
 correlation is fully explained by LTL acting on thyroid cancer; GCP = 0 means a
 shared upstream factor.
 
